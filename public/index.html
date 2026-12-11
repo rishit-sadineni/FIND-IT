@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FINDIT — Your campus, connected</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="authView" class="auth-wrap">
+    <div class="auth-brand"><span class="brand-mark">F</span><div><b>FINDIT</b><small>Your campus, connected</small></div></div>
+    <section class="auth-card">
+      <p class="eyebrow">CAMPUS COMMUNITY</p><h1>Find what matters.<br><em>Return what’s found.</em></h1>
+      <p class="muted">Sign in with your college account to report items, verify claims and find campus locations.</p>
+      <div class="auth-tabs"><button class="tab active" data-auth="login">Sign in</button><button class="tab" data-auth="register">Create account</button></div>
+      <form id="loginForm" class="form">
+        <label>Roll number<input name="rollNo" placeholder="e.g. 23071A05XX" required></label>
+        <label>Password<input name="password" type="password" placeholder="Your password" required></label>
+        <button class="primary full">Sign in</button>
+      </form>
+      <form id="registerForm" class="form hidden">
+        <label>Full name<input name="name" required placeholder="Your name"></label>
+        <label>Roll number<input name="rollNo" required placeholder="College roll number"></label>
+        <label>College email<input name="email" type="email" required placeholder="you@college.edu"></label>
+        <label>Password<input name="password" type="password" minlength="8" required placeholder="At least 8 characters"></label>
+        <button class="primary full">Create account</button>
+      </form>
+      <p class="fine">Jury demo: <b>DEMO-FINDER</b> / <b>FinditDemo2026!</b> · Claimant: <b>DEMO-OWNER</b> / <b>FinditDemo2026!</b></p><p class="fine">Google sign-in can be enabled by adding the college’s OAuth credentials. This MVP uses roll number and password.</p>
+      <p id="authError" class="error"></p>
+    </section>
+    <p class="auth-foot">A student-built campus utility concept.</p>
+  </div>
+
+  <div id="appView" class="hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">F</span><div><b>FINDIT</b><small>Campus, connected</small></div></div>
+      <nav>
+        <button class="nav-btn active" data-page="feed"><span>▦</span> Lost & Found</button>
+        <button class="nav-btn" data-page="directory"><span>⌖</span> Campus directory</button>
+        <button class="nav-btn" data-page="claims"><span>◎</span> Claims <i id="claimBadge" class="badge hidden">0</i></button>
+        <button class="nav-btn" data-page="chats"><span>◌</span> Chats</button>
+        <button class="nav-btn" data-page="notifications"><span>♧</span> Notifications</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-mini"><div class="avatar" id="avatar">R</div><div><b id="sideName">Student</b><small id="sideRoll">Roll number</small></div></div>
+        <button id="logoutBtn" class="logout">Sign out ↗</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">CAMPUS COMMUNITY</span><h2 id="pageTitle">Lost & Found</h2></div><div class="top-actions"><span class="points">✦ <b id="points">0</b> points</span><button class="profile" id="profileName">Student</button></div></header>
+
+      <section id="feedPage" class="page">
+        <div class="welcome-row"><div><h1>What are you looking for?</h1><p class="muted">Browse posts from around your campus or add a listing.</p></div><button id="newPostBtn" class="primary">＋ Create a post</button></div>
+        <div class="feed-tabs"><button class="feed-tab active" data-feed="found">Found items</button></div>
+        <div class="search-row"><input id="itemSearch" placeholder="Search found items by name, description or location…"><span class="muted small">Latest posts first</span></div>
+        <div id="itemsGrid" class="items-grid"></div>
+      </section>
+
+      <section id="directoryPage" class="page hidden">
+        <div class="page-intro"><p class="eyebrow">INDOOR WAYFINDING · E BLOCK</p><h1>Find your room.</h1><p class="muted">Enter where you are and where you want to go. Select a floor for each.</p></div>
+        <div class="floorplan-shell">
+          <div class="floorplan-top">
+            <div><p class="eyebrow">VNR VJIET · E BLOCK · CSE</p><h2>Floor navigation</h2><p class="muted small">Rooms are arranged around open walkways. Routes follow corridors and staircases, never through rooms.</p></div>
+            <div class="floor-controls">
+              <div class="route-input-row"><label for="originInput">I am at</label><input id="originInput" list="locationOptions" placeholder="e.g. E019, Staff Room, Lab"><select id="originFloor"><option value="1">Floor 1</option><option value="2">Floor 2</option><option value="3">Floor 3</option><option value="4">Floor 4</option></select></div>
+              <div class="route-input-row"><label for="destinationInput">I want to go to</label><input id="destinationInput" list="locationOptions" placeholder="e.g. E042, Seminar Hall or faculty name"><select id="destFloor"><option value="1">Floor 1</option><option value="2">Floor 2</option><option value="3">Floor 3</option><option value="4">Floor 4</option></select></div>
+              <datalist id="locationOptions"></datalist>
+              <div class="route-actions"><button id="routeRoomBtn" class="primary">Show route</button><button id="toggle3d" class="secondary">Top view</button><button id="clearRoomRoute" class="secondary">Clear</button></div>
+              <div class="faculty-quick-find"><label for="facultySearch">Find a CSE faculty member</label><div class="faculty-search-row"><input id="facultySearch" list="facultyOptions" placeholder="Type faculty name…"><datalist id="facultyOptions"></datalist><button id="facultyGoBtn" class="secondary" type="button">Set destination</button></div><p class="fine">Selecting a faculty member fills their assigned staffroom as your destination.</p></div>
+            </div>
+          </div>
+          <div class="floorplan-caption"><span><i class="legend-room"></i> Classrooms</span><span><i class="legend-service"></i> Labs / staffrooms / facilities</span><span><i class="legend-route"></i> Walking route</span></div>
+          <div class="floorplan-canvas-wrap"><div id="floorplanCanvas" class="floorplan-canvas"></div></div>
+          <div class="route-steps-panel"><div><p class="eyebrow">TURN-BY-TURN DIRECTIONS</p><h2 id="routeStepsTitle">Your route will appear here</h2></div><ol id="routeSteps"><li>Enter your current location and destination above.</li><li>Select the floor for each location.</li><li>Press Show route to see the route and directions.</li></ol></div>
+          <p class="fine floor-note">The four stacked floors are prototype layouts based on your supplied E Block sketch. Floors 1 and 2 show a seminar hall; Floor 3 shows a conference room in that position. Room numbering and exact door positions should be verified against the actual block.</p>
+        </div>
+        <div class="directory-lower"><div><p class="eyebrow">CSE FACULTY DIRECTORY</p><h2>Faculty and assigned staffrooms</h2><p class="muted small">Faculty names are taken from the official VNR VJIET CSE department page. Staffroom allocations below are random demo assignments and must be verified.</p></div><div id="facultyResults" class="directory-grid"></div></div>
+        <div class="directory-lower"><div><p class="eyebrow">OTHER CAMPUS LOCATIONS</p><h2>Campus facilities</h2></div><div id="campusResults" class="directory-grid"></div></div>
+      </section>
+
+      <section id="claimsPage" class="page hidden"><div class="page-intro"><p class="eyebrow">OWNERSHIP CHECK</p><h1>Claims & verification</h1><p class="muted">Review claims on items you found, or track the claims you submitted.</p></div><div id="claimsList" class="stack-list"></div></section>
+      <section id="chatsPage" class="page hidden"><div class="page-intro"><p class="eyebrow">COORDINATE A HANDOVER</p><h1>Your conversations</h1><p class="muted">Chats become available only after the finder approves a claim.</p></div><div id="chatsList" class="chat-list"></div></section>
+      <section id="notificationsPage" class="page hidden"><div class="page-intro"><p class="eyebrow">POSSIBLE MATCHES</p><h1>Notifications</h1><p class="muted">FINDIT checks new found posts against the titles of your active lost reports.</p></div><div id="notificationsList" class="stack-list"></div></section>
+    </main>
+  </div>
+
+  <dialog id="postDialog" class="modal">
+    <form id="postForm" class="modal-card" enctype="multipart/form-data">
+      <div class="modal-head"><div><p class="eyebrow">ADD TO FINDIT</p><h2>Create a listing</h2></div><button type="button" class="icon-btn" data-close="postDialog">×</button></div>
+      <label>I'm posting an item as<select name="type" id="postType"><option value="found" selected>Found</option></select></label>
+      <div class="two-col"><label>Item name<input name="title" required placeholder="e.g. Black laptop"></label><label>Category<select name="category"><option>Electronics</option><option>Accessories</option><option>Books</option><option>Clothing</option><option>Other</option></select></label></div>
+      <label>Description<textarea name="description" required placeholder="Describe the item. Avoid sharing unique proof details publicly."></textarea></label>
+      <label>Where was it lost / found?<input name="location" placeholder="e.g. Library, Block C"></label>
+      <label>Photo (JPG, PNG or WEBP; max 5 MB)<input name="photo" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      <div id="securityFields" class="security-fields">
+        <div class="section-label">Private owner-verification questions</div>
+        <p class="fine">These questions and answers are hidden from public listings. Ask about details only the owner would know.</p>
+        <label>Question<input name="q1" placeholder="e.g. Where is the scratch?"></label>
+        <label>Expected answer<input name="a1" placeholder="e.g. Near the left hinge"></label>
+        <label>Optional second question<input name="q2" placeholder="e.g. What sticker is on it?"></label>
+        <label>Expected answer<input name="a2" placeholder="e.g. Blue sticker on the bottom"></label>
+      </div>
+      <p id="postError" class="error"></p><button class="primary full">Publish listing</button>
+    </form>
+  </dialog>
+
+  <dialog id="claimDialog" class="modal"><form id="claimForm" class="modal-card"><div class="modal-head"><div><p class="eyebrow">VERIFY OWNERSHIP</p><h2>Claim this item</h2></div><button type="button" class="icon-btn" data-close="claimDialog">×</button></div><p class="muted" id="claimItemName"></p><div id="claimQuestions"></div><p class="fine">Your answers will be sent privately to the finder for review.</p><p id="claimError" class="error"></p><button class="primary full">Send answers</button></form></dialog>
+
+  <dialog id="chatDialog" class="modal"><div class="modal-card"><div class="modal-head"><div><p class="eyebrow">PRIVATE CHAT</p><h2 id="chatTitle">Arrange a handover</h2></div><button class="icon-btn" data-close="chatDialog">×</button></div><div id="messageList" class="message-list"></div><form id="messageForm" class="message-form"><input name="body" placeholder="Write a message…" required maxlength="1000"><button class="primary">Send</button></form></div></dialog>
+
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
