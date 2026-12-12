@@ -1,0 +1,290 @@
+[
+  {
+    "id": "cse-faculty-001",
+    "name": "Somavarapu Jahnavi",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E021",
+    "cabinNumber": "E021",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-002",
+    "name": "Dr. T. Gnana Prakash",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E021",
+    "cabinNumber": "E021",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-003",
+    "name": "Dr. N. Sandeep Chaitanya",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E021",
+    "cabinNumber": "E021",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-004",
+    "name": "Dr. Deepak Sukheja",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E021",
+    "cabinNumber": "E021",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-005",
+    "name": "Dr. Thayyaba Khatoon",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E022",
+    "cabinNumber": "E022",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-006",
+    "name": "Dr. Sabbineni Nagini",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E022",
+    "cabinNumber": "E022",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-007",
+    "name": "Sk. Saddam Hussain",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E022",
+    "cabinNumber": "E022",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-008",
+    "name": "Dr. Annapu Reddy Brahmananda Reddy",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E022",
+    "cabinNumber": "E022",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-009",
+    "name": "Dr. Siripurapu Nyemeesha",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E023",
+    "cabinNumber": "E023",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-010",
+    "name": "Ch. Suresh Kumar Raju",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E023",
+    "cabinNumber": "E023",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-011",
+    "name": "Dr. Redrowthu Vijaya Saraswathi",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E023",
+    "cabinNumber": "E023",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-012",
+    "name": "K. Jhansi Lakshmi Bai",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E023",
+    "cabinNumber": "E023",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-013",
+    "name": "V. V. Bhaskara Reddy",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E024",
+    "cabinNumber": "E024",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-014",
+    "name": "Dr. G. Ramesh Chandra",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E024",
+    "cabinNumber": "E024",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-015",
+    "name": "Neerukonda Lakshmi Kalyani",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E024",
+    "cabinNumber": "E024",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-016",
+    "name": "Nyaramneni Sarika",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E024",
+    "cabinNumber": "E024",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-017",
+    "name": "Dr. Motupalli Ravi Kanth",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E031",
+    "cabinNumber": "E031",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-018",
+    "name": "Dr. Lingineni Indira",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E031",
+    "cabinNumber": "E031",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-019",
+    "name": "Dr. B. V. Kiran Mayee",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E031",
+    "cabinNumber": "E031",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-020",
+    "name": "Dr. V. Srikanth Reddy",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E031",
+    "cabinNumber": "E031",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-021",
+    "name": "J. Pushpa Kumari",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E032",
+    "cabinNumber": "E032",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-022",
+    "name": "Dr. Alli Madhavi",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E032",
+    "cabinNumber": "E032",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-023",
+    "name": "Dr. Pokuri Bharath Kumar Chowdary",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E032",
+    "cabinNumber": "E032",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-024",
+    "name": "Dr. Vadlana Baby",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E032",
+    "cabinNumber": "E032",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-025",
+    "name": "Dr. Nekkanti Venkata Sailaja",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E033",
+    "cabinNumber": "E033",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-026",
+    "name": "Aswani Suddapalli",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E033",
+    "cabinNumber": "E033",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-027",
+    "name": "P. Rama Krishna",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E033",
+    "cabinNumber": "E033",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-028",
+    "name": "Dr. Anjusha Nitin Pimpalshende",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E033",
+    "cabinNumber": "E033",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-029",
+    "name": "Dr. D. N. Vasundhara",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E034",
+    "cabinNumber": "E034",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-030",
+    "name": "Dr. Venkata Ramana Kaneti",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E034",
+    "cabinNumber": "E034",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-031",
+    "name": "Dr. C. Kiran Mai",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E034",
+    "cabinNumber": "E034",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  },
+  {
+    "id": "cse-faculty-032",
+    "name": "Dr. Myneni Madhu Bala",
+    "department": "Computer Science & Engineering",
+    "staffroom": "E034",
+    "cabinNumber": "E034",
+    "floor": 1,
+    "allocationType": "Demo assignment \u2014 verify with college"
+  }
+]

@@ -1,0 +1,396 @@
+[
+  {
+    "id": "demo-found-laptop",
+    "type": "found",
+    "title": "Black laptop",
+    "category": "Electronics",
+    "description": "Black laptop found after a lecture. Owner should identify a private mark.",
+    "location": "E Block — classroom corridor",
+    "photo": "/items/laptop.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "Where is the small scratch?",
+        "answer": "Near the left hinge"
+      },
+      {
+        "question": "What sticker is on the underside?",
+        "answer": "Blue robotics sticker"
+      }
+    ],
+    "createdAt": "2026-12-11T23:29:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-earbuds",
+    "type": "found",
+    "title": "Wireless earbuds case",
+    "category": "Electronics",
+    "description": "Wireless earbuds case picked up near the seating area.",
+    "location": "E Block — common area",
+    "photo": "/items/earbuds.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "What is the case colour?",
+        "answer": "Matte black"
+      }
+    ],
+    "createdAt": "2026-12-11T23:12:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-bottle",
+    "type": "found",
+    "title": "Blue stainless-steel bottle",
+    "category": "Accessories",
+    "description": "Blue reusable bottle found after a club meeting.",
+    "location": "Near the library",
+    "photo": "/items/water-bottle.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "What initials are on the bottom?",
+        "answer": "AR initials"
+      }
+    ],
+    "createdAt": "2026-12-11T22:55:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-id",
+    "type": "found",
+    "title": "College ID card in clear sleeve",
+    "category": "Other",
+    "description": "An ID card in a transparent sleeve. Claimant must verify details privately.",
+    "location": "E Block — entrance",
+    "photo": "/items/college-id.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "What colour is the lanyard?",
+        "answer": "Blue"
+      }
+    ],
+    "createdAt": "2026-12-11T22:38:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-keys",
+    "type": "found",
+    "title": "Set of keys with dark keychain",
+    "category": "Other",
+    "description": "A small set of keys found near the corridor.",
+    "location": "E Block — central corridor",
+    "photo": "/items/keys.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "Describe the keychain.",
+        "answer": "Rectangular dark keychain"
+      }
+    ],
+    "createdAt": "2026-12-11T22:21:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-backpack",
+    "type": "found",
+    "title": "Black college backpack",
+    "category": "Accessories",
+    "description": "Black backpack found near a classroom block.",
+    "location": "E Block — classroom side",
+    "photo": "/items/backpack.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "What is attached to the zip?",
+        "answer": "Small metal tag"
+      }
+    ],
+    "createdAt": "2026-12-11T22:04:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-hoodie",
+    "type": "found",
+    "title": "Navy blue hoodie",
+    "category": "Clothing",
+    "description": "Navy hoodie left behind after the afternoon session.",
+    "location": "E Block — seminar hall side",
+    "photo": "/items/hoodie.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "What is printed inside the neck label?",
+        "answer": "Initials on the label"
+      }
+    ],
+    "createdAt": "2026-12-11T21:47:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-glasses",
+    "type": "found",
+    "title": "Transparent frame glasses",
+    "category": "Accessories",
+    "description": "Pair of transparent-frame glasses found on a desk.",
+    "location": "E Block — Lab 2",
+    "photo": "/items/glasses.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "Describe the case or mark.",
+        "answer": "Small scratch on right arm"
+      }
+    ],
+    "createdAt": "2026-12-11T21:30:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-usb",
+    "type": "found",
+    "title": "Black and red USB drive",
+    "category": "Electronics",
+    "description": "USB drive found near a lab workstation.",
+    "location": "E Block — Lab 1",
+    "photo": "/items/usb-drive.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "What colour is the slider?",
+        "answer": "Red"
+      }
+    ],
+    "createdAt": "2026-12-11T21:13:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-found-watch",
+    "type": "found",
+    "title": "Black wristwatch",
+    "category": "Accessories",
+    "description": "Black wristwatch found near the stairs.",
+    "location": "E Block — staircase",
+    "photo": "/items/wristwatch.webp",
+    "ownerId": "demo-finder-001",
+    "ownerName": "Maya Rao",
+    "ownerRollNo": "DEMO-FINDER",
+    "status": "open",
+    "securityQuestions": [
+      {
+        "question": "Describe the strap.",
+        "answer": "Black strap"
+      }
+    ],
+    "createdAt": "2026-12-11T20:56:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-calculator",
+    "type": "lost",
+    "title": "Casio scientific calculator",
+    "category": "Electronics",
+    "description": "Lost a black scientific calculator with a small name label on the back.",
+    "location": "E Block — between Lab 1 and corridor",
+    "photo": "/items/calculator.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T20:39:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-phone",
+    "type": "lost",
+    "title": "Black smartphone",
+    "category": "Electronics",
+    "description": "Lost a black smartphone. Please contact through FINDIT; owner will verify it privately.",
+    "location": "E Block — central corridor",
+    "photo": "/items/smartphone.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T20:22:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-notebook",
+    "type": "lost",
+    "title": "Brown spiral notebook",
+    "category": "Books",
+    "description": "Brown spiral notebook with class notes inside.",
+    "location": "E Block — classroom corridor",
+    "photo": "/items/notebook.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T20:05:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-earphones",
+    "type": "lost",
+    "title": "Wired earphones",
+    "category": "Electronics",
+    "description": "Black wired earphones with a 3.5 mm connector.",
+    "location": "E Block — Lab 3",
+    "photo": "/items/wired-earphones.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T19:48:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-powerbank",
+    "type": "lost",
+    "title": "Black power bank",
+    "category": "Electronics",
+    "description": "Black power bank, compact size. Owner can identify its capacity and marks.",
+    "location": "E Block — seminar hall",
+    "photo": "/items/power-bank.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T19:31:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-umbrella",
+    "type": "lost",
+    "title": "Foldable black umbrella",
+    "category": "Accessories",
+    "description": "Foldable black umbrella with a curved handle.",
+    "location": "E Block — entrance",
+    "photo": "/items/umbrella.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T19:14:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-pouch",
+    "type": "lost",
+    "title": "Grey pencil pouch",
+    "category": "Stationery",
+    "description": "Grey zip pencil pouch containing stationery.",
+    "location": "E Block — classroom 3",
+    "photo": "/items/pencil-pouch.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T18:57:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-cap",
+    "type": "lost",
+    "title": "Navy blue cap",
+    "category": "Clothing",
+    "description": "Navy cap misplaced after class.",
+    "location": "E Block — boys washroom side",
+    "photo": "/items/cap.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T18:40:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-wallet",
+    "type": "lost",
+    "title": "Brown wallet",
+    "category": "Accessories",
+    "description": "Brown wallet. Do not post card or ID numbers publicly; owner will verify contents privately.",
+    "location": "E Block — canteen side",
+    "photo": "/items/wallet.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T18:23:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  },
+  {
+    "id": "demo-lost-racket",
+    "type": "lost",
+    "title": "Badminton racket",
+    "category": "Sports",
+    "description": "Badminton racket with a dark grip, last seen after practice.",
+    "location": "Sports area / E Block entrance",
+    "photo": "/items/badminton-racket.webp",
+    "ownerId": "demo-owner-002",
+    "ownerName": "Arjun Reddy",
+    "ownerRollNo": "DEMO-OWNER",
+    "status": "open",
+    "securityQuestions": [],
+    "createdAt": "2026-12-11T18:06:42.032Z",
+    "returnedAt": null,
+    "returnedTo": null
+  }
+]

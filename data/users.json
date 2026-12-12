@@ -1,0 +1,20 @@
+[
+  {
+    "id": "demo-finder-001",
+    "name": "Maya Rao",
+    "rollNo": "DEMO-FINDER",
+    "email": "maya.demo@findit.local",
+    "points": 20,
+    "passwordHash": "$2a$10$vNzDoiz0AzNglPg/c4Wgf.rYGzLIbPXZd8uOwjENhIxOhteCMt5iy",
+    "createdAt": "2026-12-11T23:45:08.211Z"
+  },
+  {
+    "id": "demo-owner-002",
+    "name": "Arjun Reddy",
+    "rollNo": "DEMO-OWNER",
+    "email": "arjun.demo@findit.local",
+    "points": 0,
+    "passwordHash": "$2a$10$N9obPwjN6jDAmta4CXlL9OHvN9CIpdXNZ7TqknheZ1yleTs5ElUFS",
+    "createdAt": "2026-12-11T23:45:08.280Z"
+  }
+]
